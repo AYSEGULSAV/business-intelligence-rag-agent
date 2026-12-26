@@ -1,0 +1,13 @@
+Company Knowledge Base — Fictional Retail Company
+
+SALES RETURNS POLICY
+Customers may request a return within 30 calendar days of purchase when they provide proof of purchase. Products must be in resalable condition unless they are defective. Refunds are normally processed to the original payment method. Defective products should be escalated to the customer support supervisor.
+
+INVENTORY REPLENISHMENT
+The inventory team reviews stock levels every business day. When stock quantity falls below the product reorder level, the warehouse coordinator should create a replenishment request. High-demand products should be prioritized, but replenishment quantities must be checked against recent sales trends.
+
+SALES PERFORMANCE REVIEW
+Regional sales performance is reviewed monthly. The review should compare revenue, units sold and product mix across regions. Revenue is calculated as quantity multiplied by unit price. Managers should investigate unusual changes before making operational decisions.
+
+DATA HANDLING
+Customer personal information must not be included in general analytics reports. Reports should use aggregated data wherever possible. Access to operational data should be limited to employees who need it for their role.
